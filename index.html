@@ -5,58 +5,103 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Barisal Govt. Mahila College — Bangla | Honours 2025-26</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Noto Sans Bengali', 'Noto Serif', system-ui, sans-serif; background: #fff8e7; color: #1e1e1e; }
-  header { background: #1b2a4a; color: #fff; text-align: center; padding: 28px 16px 22px; border-bottom: 5px solid #c9a227; }
-  header h1 { font-family: 'Noto Serif', serif; font-size: 28px; margin-bottom: 8px; }
-  header .bn { color: #c9a227; font-size: 22px; font-weight: 700; }
-  header .meta { margin-top: 8px; font-size: 16px; opacity: .92; }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 14px 40px; }
-  .search-box { position: sticky; top: 0; background: #fff8e7; padding: 12px 0 8px; z-index: 5; }
-  .search-box input { width: 100%; padding: 14px 18px; font-size: 18px; font-family: inherit; border: 2px solid #1b2a4a; border-radius: 10px; outline: none; background: #fff; }
-  .search-box input:focus { border-color: #c9a227; }
-  .count { font-size: 16px; color: #555; margin: 6px 2px 12px; }
-  .count b { color: #1b2a4a; }
-  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
-  thead th { background: #263e5e; color: #fff; text-align: left; padding: 12px 14px; font-size: 16px; position: sticky; top: 76px; }
-  thead th:nth-child(1), thead th:nth-child(2) { text-align: center; }
-  tbody td { padding: 10px 14px; font-size: 16px; border-bottom: 1px solid #eee5cc; }
-  tbody tr:nth-child(even) { background: #f7f3e8; }
-  tbody td:nth-child(1) { text-align: center; color: #666; width: 70px; }
-  tbody td:nth-child(2) { text-align: center; font-weight: 700; width: 150px; }
-  .empty { text-align: center; padding: 30px; color: #888; font-size: 17px; }
-  footer { text-align: center; color: #777; font-size: 14px; padding: 18px; border-top: 3px solid #c9a227; margin-top: 26px; }
-  footer a { color: #1b2a4a; }
-  @media (max-width: 600px) {
-    header h1 { font-size: 22px; }
-    header .bn { font-size: 18px; }
-    tbody td, thead th { padding: 9px 8px; font-size: 15px; }
-    tbody td:nth-child(2) { width: 110px; }
+  :root{--navy:#16324f;--navy-dark:#0f2438;--gold:#c9a227;--bg:#f4f6f8;--card:#fff;--text:#1c2733;--muted:#5c6b7a;--border:#dbe2e8;--green:#1e7d46;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  header{background:linear-gradient(135deg,var(--navy),var(--navy-dark));color:#fff;border-bottom:4px solid var(--gold)}
+  header .wrap{max-width:900px;margin:0 auto;padding:28px 14px 24px;text-align:center}
+  header h1{font-size:1.5rem;line-height:1.35}
+  header .bn{color:var(--gold);font-size:1.15rem;font-weight:700;margin-top:6px}
+  header .meta{color:#cdd8e4;font-size:.95rem;margin-top:6px}
+  .wrap{max-width:900px;margin:0 auto;padding:0 14px 48px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+  .stat{background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center}
+  .stat b{display:block;font-size:1.3rem;color:var(--navy)}
+  .stat span{font-size:.85rem;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-top:16px}
+  .search-wrap{position:relative}
+  .search-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--muted)}
+  .search-wrap input{font-family:inherit;font-size:1rem;padding:12px 14px 12px 44px;border:1.5px solid var(--border);border-radius:10px;width:100%;outline:none;background:#f8fafc}
+  .search-wrap input:focus{border-color:var(--navy);background:#fff}
+  .count{font-size:.92rem;color:var(--muted);margin-top:10px}
+  .count b{color:var(--navy)}
+  .table-card{padding:0;overflow:hidden}
+  .table-scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th,td{border:1px solid var(--border);padding:9px 10px;text-align:left}
+  thead th{background:var(--navy);color:#fff;position:sticky;top:0}
+  thead th:nth-child(1),thead th:nth-child(2){text-align:center}
+  tbody td:nth-child(1){text-align:center;color:var(--muted);white-space:nowrap}
+  tbody td:nth-child(2){text-align:center;font-weight:700;white-space:nowrap}
+  tbody tr:nth-child(even){background:#f8fafc}
+  tbody tr:hover{background:#fdf3cd}
+  .empty{text-align:center;padding:28px;color:var(--muted);font-size:1rem}
+  /* developer card */
+  .dev{margin-top:20px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:22px 16px;text-align:center}
+  .dev img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);display:block;margin:0 auto 10px}
+  .dev-title{font-size:.85rem;color:var(--muted);letter-spacing:1px}
+  .dev-name{font-size:1.25rem;font-weight:700;color:var(--navy);margin-top:2px}
+  .dev-sub{font-size:.92rem;color:var(--muted)}
+  .dev-contact{font-size:.92rem;color:var(--text);margin-top:6px}
+  .dev-contact a{color:var(--navy);text-decoration:none}
+  .dev-icons{display:flex;gap:12px;justify-content:center;margin-top:14px}
+  .dev-icon{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 2px 6px rgba(15,42,74,.18)}
+  .dev-icon svg{width:22px;height:22px;display:block}
+  .dev-icon.wa{background:#25d366}
+  .dev-icon.mail{background:#0f2a4a}
+  .dev-icon.li{background:#0a66c2}
+  .dev-icon:hover{transform:translateY(-1px);box-shadow:0 4px 10px rgba(15,42,74,.25)}
+  @media(max-width:640px){
+    header h1{font-size:1.2rem}
+    header .bn{font-size:1rem}
+    .stats{grid-template-columns:repeat(3,1fr);gap:8px}
+    .stat b{font-size:1.1rem}
+    table{font-size:.85rem}
+    th,td{padding:7px 6px}
   }
 </style>
 </head>
 <body>
-<header>
+<header><div class="wrap">
   <h1>Barisal Govt. Mahila College</h1>
   <div class="bn">বাংলা বিভাগ &bull; অনার্স ১ম বর্ষ ২০২৫-২৬</div>
-  <div class="meta">College Code: 1107 &bull; মোট ১২৬ জন</div>
-</header>
+  <div class="meta">College Code: 1107</div>
+</div></header>
 <div class="wrap">
-  <div class="search-box">
-    <input type="text" id="q" placeholder="নাম বা ID দিয়ে খুঁজুন... (যেমন: MAHFUZA বা 3005570)" autocomplete="off">
+  <div class="stats">
+    <div class="stat"><b>১২৬</b><span>মোট শিক্ষার্থী</span></div>
+    <div class="stat"><b>বাংলা</b><span>বিভাগ</span></div>
+    <div class="stat"><b>১১০৭</b><span>কলেজ কোড</span></div>
   </div>
-  <div class="count">মোট <b>১২৬</b> জন &nbsp;•&nbsp; দেখাচ্ছে <b id="shown">১২৬</b> জন</div>
-  <table>
-    <thead><tr><th>SL</th><th>ID</th><th>Name</th></tr></thead>
-    <tbody id="rows"></tbody>
-  </table>
+  <div class="card">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+      <input type="text" id="q" placeholder="নাম বা ID দিয়ে খুঁজুন... (যেমন: MAHFUZA বা 3005570)" autocomplete="off">
+    </div>
+    <div class="count">মোট <b>১২৬</b> জন &nbsp;•&nbsp; দেখাচ্ছে <b id="shown">১২৬</b> জন</div>
+  </div>
+  <div class="card table-card"><div class="table-scroll">
+    <table>
+      <thead><tr><th>SL</th><th>ID</th><th>Name</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div></div>
   <div class="empty" id="empty" style="display:none">কোনো ফলাফল মেলেনি — অন্য নাম বা ID দিয়ে চেষ্টা করুন।</div>
-  <footer>
-    MD HASAN MAHMUD &bull; 01723477809<br>
-    তথ্যসূত্র: <a href="https://bmc-honours-2025-26.vercel.app/honours-2025-26">bmc-honours-2025-26.vercel.app</a>
-  </footer>
+  <div class="dev">
+    <img src="hasan.jpg" alt="MD Hasan Mahmud">
+    <div class="dev-title">ডেভেলপার</div>
+    <div class="dev-name">MD HASAN MAHMUD</div>
+    <div class="dev-sub">Marketing Department, 21-22 Session</div>
+    <div class="dev-contact">01723477809 &bull; <a href="mailto:s21223052045@nu.ac.bd">s21223052045@nu.ac.bd</a></div>
+    <div class="dev-icons">
+      <a class="dev-icon wa" href="https://wa.me/8801723477809?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A5%A4" target="_blank" rel="noopener" aria-label="WhatsApp-এ মেসেজ করুন"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+      <a class="dev-icon mail" href="mailto:s21223052045@nu.ac.bd" aria-label="ইমেইল করুন"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+      <a class="dev-icon li" href="https://www.linkedin.com/in/mhasanm828" target="_blank" rel="noopener" aria-label="LinkedIn প্রোফাইল"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+  </div>
 </div>
 <script>
 const DATA = [{"sl": 1, "id": 3005570, "name": "MAHFUZA TANJIM SNEHA"}, {"sl": 2, "id": 3007485, "name": "SAIFA"}, {"sl": 3, "id": 3011573, "name": "JANNATI"}, {"sl": 4, "id": 3018882, "name": "MST. LAMIA AKTER"}, {"sl": 5, "id": 3020262, "name": "NODI BISWAS"}, {"sl": 6, "id": 3021710, "name": "PAKHI RANI"}, {"sl": 7, "id": 3022844, "name": "MST. SUNGILA AKTER SHAMMI"}, {"sl": 8, "id": 3023112, "name": "SHIBANI ROY"}, {"sl": 9, "id": 3023877, "name": "HABIBA AKTER"}, {"sl": 10, "id": 3024410, "name": "RUPA DAS"}, {"sl": 11, "id": 3024423, "name": "MST. NUSHRAT JAHAN MUKTA"}, {"sl": 12, "id": 3024596, "name": "LIZA AKTER"}, {"sl": 13, "id": 3033884, "name": "DEBOSREE MALA"}, {"sl": 14, "id": 3034448, "name": "SARMIN JAHAN"}, {"sl": 15, "id": 3034537, "name": "JANNAT ARA"}, {"sl": 16, "id": 3035685, "name": "KHADIZA AKTER"}, {"sl": 17, "id": 3045269, "name": "MST. MARIA AKTER"}, {"sl": 18, "id": 3045385, "name": "KAROBI DAS"}, {"sl": 19, "id": 3049045, "name": "MST. TAMANNA"}, {"sl": 20, "id": 3052529, "name": "SHIRIN AKTER"}, {"sl": 21, "id": 3055940, "name": "LIZA MONDAL"}, {"sl": 22, "id": 3056250, "name": "PRAPTI MONDOL"}, {"sl": 23, "id": 3056324, "name": "SADIA AKTER"}, {"sl": 24, "id": 3059241, "name": "SHUMIA AKTER"}, {"sl": 25, "id": 3060187, "name": "EMA AKTER"}, {"sl": 26, "id": 3060433, "name": "HAFSHA"}, {"sl": 27, "id": 3068923, "name": "TRISNA MAZUMDER"}, {"sl": 28, "id": 3078712, "name": "NADIA HOSSAIN LISA"}, {"sl": 29, "id": 3100260, "name": "ANCHAL ROY"}, {"sl": 30, "id": 3107526, "name": "TRIPTY HALDER"}, {"sl": 31, "id": 3109312, "name": "NUKTA AKTER"}, {"sl": 32, "id": 3116645, "name": "ANAMIKA CHOWDHURY"}, {"sl": 33, "id": 3136115, "name": "RAFIA AMIN MOON"}, {"sl": 34, "id": 3138379, "name": "MST. TUNHA AKTER"}, {"sl": 35, "id": 5000417, "name": "DOLA AKTER"}, {"sl": 36, "id": 5001035, "name": "MST. NIGAR TASMIN BUSHRA"}, {"sl": 37, "id": 5001980, "name": "SABIA AKTER DOLON"}, {"sl": 38, "id": 5006883, "name": "FABIYA TABASSUM"}, {"sl": 39, "id": 5007334, "name": "ISHRAT JAHAN KONA"}, {"sl": 40, "id": 5011679, "name": "TANZILA AKTER"}, {"sl": 41, "id": 5011979, "name": "SHAHARA AKTER BRISTY"}, {"sl": 42, "id": 5014155, "name": "MST. AYSHA KHANOM"}, {"sl": 43, "id": 5031515, "name": "BAISHAKHI RANI"}, {"sl": 44, "id": 5032027, "name": "SINTHIA AKTER"}, {"sl": 45, "id": 5033911, "name": "MOHENE HASAN"}, {"sl": 46, "id": 5039372, "name": "SHETA GHARAMI"}, {"sl": 47, "id": 5039434, "name": "MST. SUMAIA AKTER JANNAT"}, {"sl": 48, "id": 5040585, "name": "GAZI MEHERUN NESA"}, {"sl": 49, "id": 5046026, "name": "CHAITI SARKER"}, {"sl": 50, "id": 5049857, "name": "MONISHA KAR SATHI"}, {"sl": 51, "id": 5051754, "name": "HABIBA"}, {"sl": 52, "id": 5052295, "name": "SORNA"}, {"sl": 53, "id": 5053639, "name": "MOHANA KARMAKAR"}, {"sl": 54, "id": 5054275, "name": "PUJA DAS"}, {"sl": 55, "id": 5058428, "name": "HAFIZA AKHTAR"}, {"sl": 56, "id": 5060190, "name": "POPY"}, {"sl": 57, "id": 5062081, "name": "JAYA JAYDHAR"}, {"sl": 58, "id": 5067211, "name": "NUSRAT JAHAN MIM"}, {"sl": 59, "id": 5068082, "name": "APARNA BALLAV"}, {"sl": 60, "id": 5068141, "name": "JANNATUL ISLAM ONY"}, {"sl": 61, "id": 5069424, "name": "MST. MUNIA AKTER"}, {"sl": 62, "id": 5070527, "name": "JANNATUL MAOYA"}, {"sl": 63, "id": 5072846, "name": "BORSHA AKTER"}, {"sl": 64, "id": 5075521, "name": "SADIA AFROZ"}, {"sl": 65, "id": 5076012, "name": "MAISHA AKTER AHONA"}, {"sl": 66, "id": 5077018, "name": "FATIMA KHANOM"}, {"sl": 67, "id": 5077244, "name": "SADIA AFROZ SRABONY"}, {"sl": 68, "id": 5078817, "name": "ANAMIKA DEY"}, {"sl": 69, "id": 5080230, "name": "JANNATI AKTER"}, {"sl": 70, "id": 5081723, "name": "TASNIM"}, {"sl": 71, "id": 5082020, "name": "MST. SURAIYA AKTER"}, {"sl": 72, "id": 5082494, "name": "TAJIA ISLAM TINA"}, {"sl": 73, "id": 5084434, "name": "SADIA ISLAM MOW"}, {"sl": 74, "id": 5085612, "name": "TANDRA BISWAS"}, {"sl": 75, "id": 5086171, "name": "SABAHAT JAHIN"}, {"sl": 76, "id": 5086561, "name": "DOLA SANKHA BANIK"}, {"sl": 77, "id": 5087183, "name": "MST.SANJIDA KHATUN"}, {"sl": 78, "id": 5088277, "name": "JANNATUL FATEMA"}, {"sl": 79, "id": 5090154, "name": "SHATU BAIRAGI"}, {"sl": 80, "id": 5091502, "name": "MAHIDA AKTER"}, {"sl": 81, "id": 5093193, "name": "POPY RANI"}, {"sl": 82, "id": 5093529, "name": "MST. SANJIDA ISLAM SNIGDHA"}, {"sl": 83, "id": 5099940, "name": "UMME JABIA ONNASA"}, {"sl": 84, "id": 5100077, "name": "NUPUR"}, {"sl": 85, "id": 5100956, "name": "ARIFA AKTER KONA"}, {"sl": 86, "id": 5102789, "name": "MST. JIDNE AKTER"}, {"sl": 87, "id": 5105559, "name": "BAISHAKHI"}, {"sl": 88, "id": 5106305, "name": "RINITA ISLAM ODHORA"}, {"sl": 89, "id": 5106524, "name": "MARIA SULTANA"}, {"sl": 90, "id": 5109183, "name": "SONALI AKTER MAHIN"}, {"sl": 91, "id": 5110226, "name": "MARIA ISLAM MIM"}, {"sl": 92, "id": 5110696, "name": "SUPORNA"}, {"sl": 93, "id": 5110973, "name": "SHARMIN SULTANA NISHI"}, {"sl": 94, "id": 5111157, "name": "EASSA BAIDYA"}, {"sl": 95, "id": 5117690, "name": "ISRAT JAHAN MIM"}, {"sl": 96, "id": 5124732, "name": "NUSRAT JAHAN"}, {"sl": 97, "id": 5125111, "name": "MST.SANJIDA KHANAM"}, {"sl": 98, "id": 5130530, "name": "SAHAJADI AKTER PAKHI"}, {"sl": 99, "id": 5138587, "name": "ZARIA AKTER"}, {"sl": 100, "id": 5138747, "name": "RAISA ISLAM AHONA"}, {"sl": 101, "id": 5139648, "name": "PUJA DAS"}, {"sl": 102, "id": 5142165, "name": "UMMEJAN"}, {"sl": 103, "id": 5142947, "name": "KANIJ FATEMA RITI"}, {"sl": 104, "id": 5146462, "name": "SUMIYA ISLAM"}, {"sl": 105, "id": 5147267, "name": "NIPA MONDAL"}, {"sl": 106, "id": 5147647, "name": "MST. SUMAYA"}, {"sl": 107, "id": 5157934, "name": "JANNATUL ALAM MUN"}, {"sl": 108, "id": 5165742, "name": "ADRITA JAHAN SNIGDHA"}, {"sl": 109, "id": 5173687, "name": "PURNIMA MANDAL"}, {"sl": 110, "id": 5174028, "name": "LAMIA AKTER SAUDA"}, {"sl": 111, "id": 5175260, "name": "TANIMA SHARIN"}, {"sl": 112, "id": 5180119, "name": "SHABEKUN NAHAR RIM"}, {"sl": 113, "id": 5189656, "name": "MST. SANJANA AKTHER"}, {"sl": 114, "id": 5221597, "name": "LOPA BARAI"}, {"sl": 115, "id": 5221989, "name": "JOBA DAS"}, {"sl": 116, "id": 5227360, "name": "MST. SALMA AKTER SANTA"}, {"sl": 117, "id": 5228900, "name": "MST: TANIMA ISLAM REME"}, {"sl": 118, "id": 5234868, "name": "MOST. KAJOL AKTER"}, {"sl": 119, "id": 5236958, "name": "FAHMIDA ISLAM"}, {"sl": 120, "id": 5242162, "name": "FATIMA JANNAT LIZA"}, {"sl": 121, "id": 5243946, "name": "SANJIDA AKTER PAPRI"}, {"sl": 122, "id": 7033616, "name": "HAFIJA AKTER MUNA"}, {"sl": 123, "id": 7080327, "name": "SURAIYA AKTER"}, {"sl": 124, "id": 7083682, "name": "RIMA AKTER"}, {"sl": 125, "id": 7088794, "name": "PRIANKA DEBNATH"}, {"sl": 126, "id": 7094354, "name": "NISHA AKTER"}];
