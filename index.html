@@ -28,11 +28,15 @@
   .search-wrap input:focus{border-color:var(--navy);background:#fff}
   .count{font-size:.92rem;color:var(--muted);margin-top:10px}
   .count b{color:var(--navy)}
-  .table-card{padding:0;overflow:hidden}
-  .table-scroll{overflow-x:auto}
-  table{width:100%;border-collapse:collapse;font-size:.95rem}
-  th,td{border:1px solid var(--border);padding:9px 10px;text-align:left}
-  thead th{background:var(--navy);color:#fff;position:sticky;top:0}
+  .table-card{padding:0}
+  table{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem}
+  th,td{border-bottom:1px solid var(--border);padding:9px 10px;text-align:left}
+  thead th{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  thead th:first-child{border-radius:12px 0 0 0}
+  thead th:last-child{border-radius:0 12px 0 0}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:last-child td:first-child{border-radius:0 0 0 12px}
+  tbody tr:last-child td:last-child{border-radius:0 0 12px 0}
   thead th:nth-child(1),thead th:nth-child(2){text-align:center}
   tbody td:nth-child(1){text-align:center;color:var(--muted);white-space:nowrap}
   tbody td:nth-child(2){text-align:center;font-weight:700;white-space:nowrap}
@@ -83,12 +87,12 @@
     </div>
     <div class="count">মোট <b>১২৬</b> জন &nbsp;•&nbsp; দেখাচ্ছে <b id="shown">১২৬</b> জন</div>
   </div>
-  <div class="card table-card"><div class="table-scroll">
+  <div class="card table-card">
     <table>
       <thead><tr><th>SL</th><th>ID</th><th>Name</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
-  </div></div>
+  </div>
   <div class="empty" id="empty" style="display:none">কোনো ফলাফল মেলেনি — অন্য নাম বা ID দিয়ে চেষ্টা করুন।</div>
   <div class="dev">
     <img src="hasan.jpg" alt="MD Hasan Mahmud">
